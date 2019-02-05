@@ -32,4 +32,8 @@ Place the power supply stick on the half bread board.
 2. Remove the paper from the sticky side and place the breadboards on the robot as demonstrated by the example robot.
 3. Install Arduino on Robot Chassis
 4. Connect the components as specified in the wiring chart as follows:
-
+![](https://github.com/jimmy-c-mo/BAE305-Sp19-Lab2/blob/master/Chart%202%20for%20BAE%20305%20Lab%202.PNG)
+TEST
+1. Verify it works correct with Arduino program provided by Dr. Dvorak.
+# Conclusion
+Now you know how to build the robot in the kit that must be bought for BAE 305. Have fun.
