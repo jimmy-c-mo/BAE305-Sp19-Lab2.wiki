@@ -24,3 +24,12 @@ CHASSIS
 3. Add the Nub Caster to the bottom of the back of the Chassis.
 3. Add the Side Struts into the four diagonal slots on the Chassis. 
 4. Route the cables as follows in chart:
+![](https://github.com/jimmy-c-mo/BAE305-Sp19-Lab2/blob/master/Chart%20for%20BAE%20305%20Lab%202.PNG)
+5. Attach top of the Chassis.
+ON TOP OF THE CHASSIS
+Place the power supply stick on the half bread board. 
+1. Place the TB6612 h-bridge on the mini breadboard.
+2. Remove the paper from the sticky side and place the breadboards on the robot as demonstrated by the example robot.
+3. Install Arduino on Robot Chassis
+4. Connect the components as specified in the wiring chart as follows:
+
